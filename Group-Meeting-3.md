@@ -17,7 +17,7 @@
 ### 2. **Technology**
 * Frontend UI
   * Android, Kotlin
-  * ?Local face generation
+  * ?Faces are generated on local machines
 * Backend
   * Database - For sharing generated faces, rating, ranking, weekly scores
   * Chatbot - Alicebot considered. 

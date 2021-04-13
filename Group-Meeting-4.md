@@ -4,6 +4,7 @@
 Short meeting as we were a bit pressed for time.
 We want to find our ideal match of an AI generated person.
 Pitting two faces against each other and let each user follow their favourite faces?
+Report requires a gantt chart.
 
 Is our idea not strong enough?
 I think the app should be marketed to students.

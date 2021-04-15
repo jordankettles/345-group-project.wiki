@@ -6,3 +6,4 @@ App that writes AI generated poems.
 
 Similar projects:
  - [Google's Poem Portraits](https://artsexperiments.withgoogle.com/poemportraits)
+ - [BoredHumans.com Poetry Generator](https://boredhumans.com/poetry_generator.php)

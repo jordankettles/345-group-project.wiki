@@ -2,7 +2,7 @@ Welcome to the Software Engineering Group Project 2021 wiki!
 
 
 ## Group Meetings:
-
+* [Group Meeting 5](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-5)
 * [Group Meeting 4](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-4)
 * [Group Meeting 3](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-3)
 * [Group Meeting 2](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-2)

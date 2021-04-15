@@ -4,5 +4,5 @@
 
 App that writes AI generated poems.
 
-Similar services:
+Similar projects:
  - [Google's Poem Portraits](https://artsexperiments.withgoogle.com/poemportraits)

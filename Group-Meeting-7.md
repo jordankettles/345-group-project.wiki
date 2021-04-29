@@ -8,4 +8,5 @@ PoeTREE. Build a tree from the poems you generate. Keep track of the poems you g
 
 ### Interfacing with the AI
  * Have a python program running TensorFlow with a Kotlin class acting as an API to that program, OR
- * Write the TensorFlow stuff directly in Kotlin and interface with it directly.
+ write the TensorFlow stuff directly in Kotlin and interface with it directly.
+ * Build a mock AI that handles text IO in order to get familiar with how to interface with the AI in the end product.

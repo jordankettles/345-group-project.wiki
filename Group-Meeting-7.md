@@ -11,11 +11,15 @@ PoeTREE. Build a tree from the poems you generate. Keep track of the poems you g
  * Build a mock AI that handles text IO in order to get familiar with how to interface with the AI in the end product.
 
 ### Goals
- - Tim:
+##### Tim:
  * Get one of the TensorFlow text classification models working.
 
- - Masaaki:
+##### Masaaki:
  * Explore alternatives to Android Jetpack
  * Build a wireframe for the app. [Here's a tutorial you could follow](https://careerfoundry.com/en/blog/ux-design/how-to-create-your-first-wireframe/)
- - Jordan
- * Idk yet
+
+##### Jordan
+ * Learn about UI stuff, work with Masaaki on wireframing stuff.
+
+##### Ethan
+ * Learn Kotlin. Have a mock alpha up and running.

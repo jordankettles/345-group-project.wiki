@@ -6,6 +6,8 @@ Welcome to the Software Engineering Group Project 2021 wiki!
 * [PDF](https://github.com/jordankettles/345-group-project/blob/main/COSC345_Assignment_1_report.pdf)
 
 ## Group Meetings:
+* [Group Meeting 9](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-9)
+* [Group Meeting 8](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-8)
 * [Group Meeting 7](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-7)
 * [Group Meeting 6](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-6)
 * [Group Meeting 5](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-5)

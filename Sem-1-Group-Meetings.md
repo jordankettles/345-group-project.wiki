@@ -1,5 +1,3 @@
-# Semester 1 Meetings
-
 * [Group Meeting 11](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-11)
 * [Group Meeting 10](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-10)
 * [Group Meeting 9](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-9)

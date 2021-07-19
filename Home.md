@@ -43,5 +43,6 @@ Social Media Integration - Allows users to share their poems and prompts.
 
 ## Group Meetings:
 * [Semester 1 Meetings](https://github.com/jordankettles/345-group-project/wiki/Sem-1-Group-Meetings)
+* [Semester 2 Meetings](https://github.com/jordankettles/345-group-project/wiki/Sem-2-Group-Meetings)
 
 

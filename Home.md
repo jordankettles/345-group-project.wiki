@@ -19,21 +19,20 @@ App Widget - A widget that serves poems to place on the homescreen.
 
 Social Media Integration - Allows users to share their poems and prompts. 
 
-## Reading/Research Material
-- Open AI GPT
-  - [GPT-3 Sandbox](https://github.com/shreyashankar/gpt3-sandbox)
-  - [GPT Examples](https://gpt3examples.com/#examples)
+## Research Material
+
 
 - Mobile Machine Learning
   - [How to get Machine Learning on Mobile](https://blog.vsoftconsulting.com/blog/-how-to-get-machine-learning-abilities-on-mobile-apps)
-  - [GPT-2 Andriod App](https://towardsdatascience.com/on-device-machine-learning-text-generation-on-android-6ad940c00911)
+  - [GPT-2 Android App](https://towardsdatascience.com/on-device-machine-learning-text-generation-on-android-6ad940c00911)
   - [State of AI on Mobile](https://blog.vsoftconsulting.com/blog/state-of-ai-on-android-and-ios) - includes how to steps for Andriod/iOS
   - ![Screenshot](tensorflow.PNG)
-    - From [TensorFlow Lite Guide](https://www.tensorflow.org/lite/guide)
+  - From [TensorFlow Lite Guide](https://www.tensorflow.org/lite/guide)
+  - [GPT-2 in Colaboratory](https://colab.research.google.com/github/sarthakmalik/GPT2.Training.Google.Colaboratory/blob/master/Train_a_GPT_2_Text_Generating_Model_w_GPU.ipynb)
+  - [Using gpt2headmodel](https://huggingface.co/transformers/model_doc/gpt2.html#gpt2lmheadmodel)
 
 
 ## Problems To Solve
-- Decide on tags for version numbers.
 - Decide on name for the app.
 
 

@@ -15,3 +15,7 @@
 -Investigate game engine application, text effects  
 -Investigate Collaboratory  
 -App Names
+
+![](https://github.com/jordankettles/345-group-project/blob/main/wiki-images/group-meeting-13-scan-1.png)
+
+![](https://github.com/jordankettles/345-group-project/blob/main/wiki-images/group-meeting-13-scan-2.png)

@@ -1,4 +1,4 @@
-# Art Direction Meeting next week
+# Art Direction Meeting postponed again to next week
 
 
 ## GPT-2 Progress

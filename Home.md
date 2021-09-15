@@ -33,7 +33,7 @@ Social Media Integration - Allows users to share their poems and prompts.
 
 
 ## Problems To Solve
-- Decide on name for the app.
+- Automated Testing is broken.
 
 
 ## Assignment 1

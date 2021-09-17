@@ -1,4 +1,4 @@
-# Welcome to the Software Engineering Group Project 2021 wiki!
+Welcome to the Software Engineering Group Project 2021 wiki!
 [Group Meetings](https://github.com/jordankettles/345-group-project/wiki#group-meetings)
 
 We are going to build an AI generated poetry app using a custom trained AI model to produce poems based on short prompts as little as a single word or phrase. Users can then pick a new prompt from the generated poem or suggest a different prompt altogether. This app will allow users to find inspiration when stuck in a creative block.

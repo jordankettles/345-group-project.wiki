@@ -29,7 +29,7 @@ Social Media Integration - Allows users to share their poems and prompts.
 - Mobile Machine Learning
   - [How to get Machine Learning on Mobile](https://blog.vsoftconsulting.com/blog/-how-to-get-machine-learning-abilities-on-mobile-apps)
   - [GPT-2 Android App](https://towardsdatascience.com/on-device-machine-learning-text-generation-on-android-6ad940c00911)
-  - [State of AI on Mobile](https://blog.vsoftconsulting.com/blog/state-of-ai-on-android-and-ios) - includes how to steps for Andriod/iOS
+  - [State of AI on Mobile](https://blog.vsoftconsulting.com/blog/state-of-ai-on-android-and-ios) - includes how to steps for Android/iOS
   - ![Screenshot](tensorflow.PNG)
   - From [TensorFlow Lite Guide](https://www.tensorflow.org/lite/guide)
   - [GPT-2 in Colaboratory](https://colab.research.google.com/github/sarthakmalik/GPT2.Training.Google.Colaboratory/blob/master/Train_a_GPT_2_Text_Generating_Model_w_GPU.ipynb)

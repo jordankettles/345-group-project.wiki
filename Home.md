@@ -18,7 +18,7 @@ The AI will be based on GPT-2, custom trained to generate poetry specifically. T
 * [Why Automated Tests don't work](https://github.com/jordankettles/345-group-project/wiki/Why-Automated-Tests-don't-work)
 * Add link to how to Upload tests to code cov here.
 
-### Secondary Goals
+## Secondary Goals
 App Widget - A widget that serves poems to place on the homescreen. 
 
 Social Media Integration - Allows users to share their poems and prompts. 

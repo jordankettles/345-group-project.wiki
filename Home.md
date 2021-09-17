@@ -1,4 +1,4 @@
-Welcome to the Software Engineering Group Project 2021 wiki!
+# Welcome to the Software Engineering Group Project 2021 wiki!
 [Group Meetings](https://github.com/jordankettles/345-group-project/wiki#group-meetings)
 
 We are going to build an AI generated poetry app using a custom trained AI model to produce poems based on short prompts as little as a single word or phrase. Users can then pick a new prompt from the generated poem or suggest a different prompt altogether. This app will allow users to find inspiration when stuck in a creative block.
@@ -13,6 +13,10 @@ The AI will be based on GPT-2, custom trained to generate poetry specifically. T
 - AI Design -- The team will specify the expected inputs and outputs of the AI and the training samples that it will need. 
 
 - Data Collection -- A massive sample of poetry data will be required to produce convincing AI. This data must be found, formatted, and sorted for training. 
+
+## Automated Tests
+* [Why Automated Tests don't work](https://github.com/jordankettles/345-group-project/wiki/Why-Automated-Tests-don't-work)
+* Add link to how to Upload tests to code cov here.
 
 ### Secondary Goals
 App Widget - A widget that serves poems to place on the homescreen. 

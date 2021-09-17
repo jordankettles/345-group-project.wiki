@@ -1,6 +1,6 @@
 ## Why do Automated Tests not work in our GitHub workflow?
 
-### Add how to upload to code cov link here.
+### [Uploading Tests (manually)](https://github.com/jordankettles/345-group-project/wiki/Uploading-Tests)
 
 When our GitHub actions workflow uses the Android Emulator Runner GitHub action, the action creates an android emulator to run instrumented tests on. The heap size of this emulator is only 16MB, and is too small to power our app.
 

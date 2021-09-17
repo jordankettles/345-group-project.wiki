@@ -5,7 +5,7 @@ We are going to build an AI generated poetry app using a custom trained AI model
 
 The app aims to be interactive enough to be engaging, but to not require so much input from the user to be cumbersome. When using the app, users should feel free to allow their mind to wander and explore new ideas. 
 
-### Artificial Intelligence
+## Artificial Intelligence
 The AI will be based on GPT-2, custom trained to generate poetry specifically. The model will be converted to a Tensorflow Lite model for use on Android.
 
 - Testing Android App Integration -- This will need to be completed early on to assess the feasibility of running the AI on mobile hardware. 
@@ -30,7 +30,6 @@ Social Media Integration - Allows users to share their poems and prompts.
   - [How to get Machine Learning on Mobile](https://blog.vsoftconsulting.com/blog/-how-to-get-machine-learning-abilities-on-mobile-apps)
   - [GPT-2 Android App](https://towardsdatascience.com/on-device-machine-learning-text-generation-on-android-6ad940c00911)
   - [State of AI on Mobile](https://blog.vsoftconsulting.com/blog/state-of-ai-on-android-and-ios) - includes how to steps for Android/iOS
-  - ![Screenshot](tensorflow.PNG)
   - From [TensorFlow Lite Guide](https://www.tensorflow.org/lite/guide)
   - [GPT-2 in Colaboratory](https://colab.research.google.com/github/sarthakmalik/GPT2.Training.Google.Colaboratory/blob/master/Train_a_GPT_2_Text_Generating_Model_w_GPU.ipynb)
   - [Using gpt2headmodel](https://huggingface.co/transformers/model_doc/gpt2.html#gpt2lmheadmodel)

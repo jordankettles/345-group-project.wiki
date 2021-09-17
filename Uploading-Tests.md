@@ -1,5 +1,3 @@
-# Uploading Tests
-
 This page explains how to upload tests to Code Cov after making a commit to the main branch.
 
 Prerequisites:

@@ -1,5 +1,3 @@
-# Comparison of our Custom GPT2 Models
-
 "Art is so subjective, and people can react however they want." - Jennifer Aniston
 
 Which one do you think performs better?

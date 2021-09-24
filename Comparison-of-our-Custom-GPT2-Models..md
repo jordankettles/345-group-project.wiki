@@ -1,8 +1,8 @@
 # Comparison of our Custom GPT2 Models
 
-Which one do you think performs better?
-
 "Art is so subjective, and people can react however they want." - Jennifer Aniston
+
+Which one do you think performs better?
 
 ## Version 1:
 Trained for 3 Epochs.

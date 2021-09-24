@@ -9,6 +9,7 @@ The app aims to be interactive enough to be engaging, but to not require so much
 ## Artificial Intelligence
 
 [Comparison of our Custom-Trained GPT2 Models.](https://github.com/jordankettles/345-group-project/wiki/Comparison-of-our-Custom-GPT2-Models.)
+
 The AI will be based on GPT-2, custom trained to generate poetry specifically. The model will be converted to a Tensorflow Lite model for use on Android.
 
 - Testing Android App Integration -- This will need to be completed early on to assess the feasibility of running the AI on mobile hardware. 

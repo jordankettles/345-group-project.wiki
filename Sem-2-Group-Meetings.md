@@ -4,3 +4,4 @@
 * [Group Meeting 15](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-15)
 * [Group Meeting 16 & 17](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-16-&-17)
 * [Group Meeting 18](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-18)
+* [Group Meeting 19](https://github.com/jordankettles/345-group-project/wiki/Group-Meeting-19)
